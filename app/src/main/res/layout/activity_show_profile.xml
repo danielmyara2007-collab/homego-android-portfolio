@@ -1,0 +1,258 @@
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+tools:context=".ShowProfile">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+    android:id="@+id/textView5"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Your Profile"
+    android:textSize="25sp"
+    android:textStyle="bold"
+    android:layout_marginStart="48dp"
+    android:layout_marginTop="50dp">
+
+</TextView>
+
+    <Button
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/colorPrimary"
+        android:elevation="4dp"
+        android:id="@+id/edit_profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="-35dp"
+        android:layout_marginEnd="16dp"
+        android:text="Edit"
+        android:textSize="18dp"
+
+        android:textStyle="bold">
+
+    </Button>
+
+
+    <ImageButton
+    android:id="@+id/backToProfile"
+    android:layout_width="28dp"
+    android:layout_height="28dp"
+    android:layout_marginTop="-45dp"
+    android:layout_marginStart="16dp"
+    android:adjustViewBounds="true"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:padding="4dp"
+    android:scaleType="fitCenter"
+    android:src="@drawable/back" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/addHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="12dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardElevation="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/profile_image"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_gravity="center"
+                android:layout_marginBottom="12dp"
+                android:foreground="@drawable/circle_background_white"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_background" />
+
+            <Button
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-30dp"
+                android:textSize="20dp"
+                android:text="Change"
+                android:id="@+id/changePfp">
+            </Button>
+
+            <TextView
+                android:id="@+id/profile_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Name"
+                android:textSize="38dp"
+                android:textStyle="bold"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_marginTop="4dp"/>
+            <EditText
+                android:visibility="gone"
+                android:id="@+id/profile_nameEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your Name"
+                android:textSize="38dp"
+                android:textStyle="bold"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_marginTop="-8dp"/>
+
+            <TextView
+                android:id="@+id/profileFamilyName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your family name"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="20dp"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_marginTop="2dp"/>
+            <EditText
+                android:id="@+id/profileFamilyNameEdit"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Your family name"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="20dp"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_marginTop="-4dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+<View
+    android:layout_width="match_parent"
+    android:layout_height="1dp"
+    android:layout_marginTop="20dp"
+    android:layout_marginStart="32dp"
+    android:layout_marginEnd="32dp"
+    android:background="@android:color/darker_gray">
+
+</View>
+
+    <TextView
+        android:id="@+id/profile_name1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name:"
+        android:textSize="18dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="20dp">
+    </TextView>
+
+    <TextView
+        android:id="@+id/profile_family_name1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Family Name:"
+        android:textSize="18dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="20dp">
+    </TextView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:background="@android:color/darker_gray">
+
+    </View>
+
+
+    <TextView
+        android:id="@+id/email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email:"
+        android:textSize="18dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="20dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/emailEdit"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Email:"
+        android:textSize="18dp"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="-37dp">
+    </EditText>
+
+    <TextView
+        android:id="@+id/phone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phone:"
+        android:textSize="18dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="20dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/phoneEdit"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phone:"
+        android:textSize="18dp"
+        android:layout_marginStart="150dp"
+        android:layout_marginTop="-37dp">
+    </EditText>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:background="@android:color/darker_gray">
+
+    </View>
+
+    <TextView
+        android:id="@+id/birthday"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Birth Date:"
+        android:textSize="18dp"
+        android:layout_marginStart="48dp"
+        android:layout_marginTop="20dp">
+    </TextView>
+
+    <EditText
+        android:id="@+id/birthdayEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Birth Date:"
+        android:textSize="18dp"
+        android:layout_marginStart="150dp"
+        android:visibility="gone"
+        android:layout_marginTop="-37dp">
+    </EditText>
+
+
+</LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

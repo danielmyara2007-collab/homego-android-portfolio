@@ -1,0 +1,5 @@
+# Documented settings for a future separately authorized service-enabled build.
+# The portfolio build ignores these settings and never contacts a service.
+checkout.url=
+notifications.url=
+# SMTP credentials must live on a backend or secret store, never in an Android client.

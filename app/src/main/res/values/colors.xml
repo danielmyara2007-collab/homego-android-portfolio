@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#4CAF50</color>
+    <color name="gray">#7E8A88</color>
+    <color name="grey">#7E8A88</color>
+    <color name="colorPrimary">#1976D2</color>
+    <color name="colorPrimaryDark">#1565C0</color>
+    <color name="colorAccent">#4FC3F7</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#666666</color>
+    <color name="textDisabled">#9E9E9E</color>
+    <color name="overlayBackground">#D9FFFFFF</color>
+    <color name="overlayBackgroundHigh">#FCFFFFFF</color>
+    <color name="divider">#DDDDDD</color>
+    <color name="buttonRed">#E53935</color>
+    <color name="buttonBlue">#1976D2</color>
+    <color name="chipBackground">#E3F2FD</color>
+    <color name="chipText">#1565C0</color>
+</resources>

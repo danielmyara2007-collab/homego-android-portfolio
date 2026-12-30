@@ -1,0 +1,25 @@
+{
+  "project_info": {
+    "project_number": "DEMO_PROJECT_NUMBER",
+    "project_id": "DEMO_PROJECT_ID",
+    "storage_bucket": "example.invalid"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "DEMO_APP_ID",
+        "android_client_info": {
+          "package_name": "com.example.homego"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "DEMO_API_KEY"
+        }
+      ],
+      "oauth_client": [],
+      "services": {}
+    }
+  ],
+  "configuration_version": "1"
+}
